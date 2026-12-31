@@ -175,7 +175,7 @@ In the AIP-C01 exam context, AWS Glue is the managed option with the least effor
 
 - **Full online study guide & flashcards:** [AIP-C01 Study Guide on PassIT](https://passitstudy.com/en/guides/aws_aip_c01/)
 - **5 more explained exam questions:** [AIP-C01 Free Exam Questions](https://passitstudy.com/en/certifications/aws_aip_c01/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AIP-C01 mock exam](https://passitstudy.com/en/demo/aws_aip_c01/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AIP-C01 practice exam](https://passitstudy.com/en/exam/aws_aip_c01/)
 - **Complete bank (1,264 explained questions, 150 flashcards, 54 cheat-sheet cards, 5 guide chapters, €2.99 one-time, no subscription):** [AIP-C01 Certification Pack](https://passitstudy.com/en/certifications/aws_aip_c01/)
 
 ## Disclaimer
